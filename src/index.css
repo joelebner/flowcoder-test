@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-flow-green: #22c55e;
+  --color-flow-green-dark: #16a34a;
+  --color-flow-green-light: #dcfce7;
+  --color-flow-black: #0a0a0a;
+  --color-flow-gray: #737373;
+  --color-flow-border: #e5e5e5;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-flow-border;
+  }
+
+  body {
+    @apply bg-white text-flow-black font-sans antialiased;
+  }
+}
